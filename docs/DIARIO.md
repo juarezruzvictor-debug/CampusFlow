@@ -16,3 +16,4 @@ Registro real de la sesión automatizada. No representa ocho sesiones ni revisio
 | T10 | Métricas, estilo y regla responsive | HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
 | T11 | Etiquetas, título accesible y foco simulado | HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
 | T12 | README, SKILLS, guion de exposición, diario y prueba DOM reproducible | HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
+| T13 | Filtro de responsable, reinicio de demo y mejora CSS | 3 pruebas Node, DOM simulado con filtros combinados y reinicio, sintaxis y HTTP correctos | Revisión visual humana pendiente |
