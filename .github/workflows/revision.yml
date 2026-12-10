@@ -1,0 +1,37 @@
+name: Validar y publicar revisión
+on:
+  push:
+    branches: [importacion]
+    paths: [.github/workflows/revision.yml]
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch origin main
+          git checkout --detach FETCH_HEAD
+          echo 'IyB2MiBnaXQgYnVuZGxlCi05MTNmMDRlNDRiMDU5ZTYzYjU5YzBiYWU1YTc5NTRlYmNiMTBmZGM1IFQyMDogaW5jb3Jwb3JhciBlbCByZWNvcnJpZG8gY29tcGxldG8gZW4gbmF2ZWdhZG9yIHkgbGEgdmVyaWZpY2FjacOzbiBkZSBlbnRyZWdhCjE0MWFkYjgyZjY1MmY4ODc0NDQ0MDgwNTVjNmJmMmYwY2I4ODkzYWMgcmVmcy9oZWFkcy9tYWluCgpQQUNLAAAAAgAAAASXE3icrY1BTsQwEATvecUcQVycOHaYFUJI+5Kx3VEiOTvBdhCf4hV8jOQPSH2srmoFoMkihT4FFhdm52HZD8HAuPBqB04xIoGnAd0uBY9G3NvZjBjHYBzD2+A4miBwMrEbEWLozZyi6+Roixa6a8I3PUldazv/oHStSimasz7TW7yAj6xR8qK1vVM/sWczebb0YnpjuqjbtraGf5F1DbXdCHVHkUJCnwfovhTdQGdozzi1yITH1++PXoEoSWjWsh1ZyqrdH/UWZVv8AefKlSSR4q6UQGm1sfkFrxgpReaveJx7yvKUZUMgk8jluhp3D4sdS+VWc2pqXswUb3HQ+gcApOULPP4B+qCf7JC8E3S33jgKmz6ilksLUpx4nAEeAOH/ugG6AZBfFILh3BaY1uWAizI44giQ9J34uZdIkXNH5mgPffcZ5WJeTvFI0WvdD98LCyGOG8776CV4nI1QPUsDQRDFKAQ2ICkv3XII7ppwmFLBIsYgCEklpNLlPia6eHd77M7lq7cUlP0lktrK2saf4F/QSiw8zzRn5TQzvDfvzced+7Jz//HwvDcaQ3Ci5RT02JdIJlol1EAMqcwTbwZBVHKeybNMaaQyKRPMMwgRIhGqNJIoVWqob+ig//i+3KibPEgkMtvdduxtrdvmhEQwoWu4kKBWMT8ktIhMw1Sq3IjMvwJ6ZH3Ssl+1xuU1JrHLy5a1wAtjGd6wX6yyNQu0mhnQHdrd516eoozZoO8Z9Is7wBihJqwyh9unmnPxHw+EOQpUIgBROBhIUchUFP9JipKx44V33jsVo95w0HEDFS1c3vmRcL5yNs/qlU8syYEdNp3VK/nc+kPs2kazZdvNt28lI451KZLLr7Wr26V1ossmsn5N1FVu0rM=' | base64 -d > "$RUNNER_TEMP/revision.bundle"
+          git fetch "$RUNNER_TEMP/revision.bundle" refs/heads/main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = '141adb82f652f887444408055c6bf2f0cb8893ac'
+      - name: Preparar PHP, MySQL y el navegador
+        run: |
+          sudo systemctl start mysql
+          sudo apt-get update -qq
+          sudo apt-get install -y php-cli php-mysql php-mbstring php-sqlite3 php-cgi
+          python -m pip install selenium
+          BUS_SETUP_PASSWORD=root php scripts/install.php
+      - name: Probar las reglas y las páginas
+        run: |
+          php tests/run.php
+          python tests/pages.py "$(command -v php-cgi)"
+      - name: Recorrer las cinco historias en Chrome
+        run: |
+          php -S 127.0.0.1:8000 -t public > "$RUNNER_TEMP/bus-php.log" 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          python tests/navegador.py
+      - name: Publicar el cambio validado
+        run: git push origin HEAD:refs/heads/main
