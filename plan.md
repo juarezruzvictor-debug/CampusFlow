@@ -68,3 +68,6 @@
 
 - [x] T15. Identificar el trayecto encima de sus avisos
   - Aceptación. La consulta identifica línea, sentido y parada incluso cuando no hay avisos.
+
+- [x] T16. Guiar la elección de sentido y parada
+  - Aceptación. Los selectores dependientes se activan al elegir su campo anterior y descartan selecciones incompatibles.

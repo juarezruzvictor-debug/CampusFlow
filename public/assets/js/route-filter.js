@@ -2,6 +2,7 @@ const code = document.querySelector('#code');
 const line = document.querySelector('#line');
 const stop = document.querySelector('#stop');
 function limitOptions(select, parent) {
+    select.disabled = !parent;
     for (const option of select.options) {
         const allowed = !option.value || option.dataset.parent === parent;
         option.disabled = !allowed;
