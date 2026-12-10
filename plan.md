@@ -9,8 +9,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T01. Crear el proyecto y arrancarlo
   - Aceptación: La portada responde en http://localhost:8000.
   - Comprobado: HTTP 200; 1 pruebas Node correctas, sintaxis correcta.
-- [ ] T02. Organizar el código y configurar las skills
+- [x] T02. Organizar el código y configurar las skills
   - Aceptación: Existen src, tests y tres carpetas de skills.
+  - Comprobado: HTTP 200; 1 pruebas Node correctas, sintaxis correcta.
 
 ## Datos
 - [ ] T03. Definir tareas de ejemplo y modelo (H1)
