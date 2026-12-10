@@ -77,3 +77,6 @@
 
 - [x] T18. Confirmar el retorno a moderación
   - Aceptación. Después de procesar la retirada, la pantalla muestra un mensaje de estado.
+
+- [x] T19. Preparar la exposición de 15 minutos para los tres integrantes
+  - Aceptación. La ficha se conserva y el guion y las diapositivas reparten las cinco partes evaluadas.

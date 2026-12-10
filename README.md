@@ -1,5 +1,5 @@
 # Bus a Tiempo
-**Víctor Juárez Ruz · 2.º DAW · EIG**
+**Víctor Juárez, Diego Villabaso y Alberto González · 2.º DAW · EIG**
 Práctica 3 de Itinerario para la empleabilidad. Una web adaptable para consultar retrasos y cancelaciones comunicados por viajeros. El catálogo y los avisos iniciales son ficticios.
 
 ## Inicio rápido en Windows con XAMPP
@@ -35,7 +35,7 @@ Los avisos iniciales caducan dos horas después de su publicación. Si montaste 
 ## Comprobar la entrega
 - `php tests/run.php` ejecuta la batería de reglas de negocio sobre una base temporal en memoria.
 - `python tests/pages.py C:/xampp/php/php-cgi.exe` recorre las páginas reales mediante CGI, usando sesiones y una base efímera. Requiere Python 3 y PHP CGI. No modifica la base de la aplicación.
-- `git log --reverse --oneline` muestra el commit inicial y los doce de tarea; `git branch` muestra las ramas de trabajo.
+- `git log --reverse --oneline` muestra el historial de main con las veinte tareas y la planificación inicial; `git branch` muestra las ramas de trabajo.
 - Consulta tests/manual-tests.md para el recorrido en navegador. docs/ contiene la presentación en PDF, el guion para 15 minutos, el diario y el vídeo de respaldo. El vídeo reproduce la salida de una ejecución de las pruebas de las páginas.
 
 ## Localizar una función
