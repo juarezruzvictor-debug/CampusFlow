@@ -46,3 +46,4 @@ Los avisos iniciales caducan dos horas después de su publicación. Si montaste 
 | H3 Cuenta y sesión | src/auth.php, public/register.php, public/login.php |
 | H4 Publicar y retirar avisos propios | public/report-create.php, public/my-reports.php, src/reports.php |
 | H5 Mantener catálogo y moderar | public/admin/, src/catalog.php, src/moderation.php |
+Para probar sin servidor, abre ABRIR-DEMO.html con doble clic. Esta demo local permite consultar, publicar y retirar avisos ficticios. Las cuentas y la administración están en la aplicación PHP.
