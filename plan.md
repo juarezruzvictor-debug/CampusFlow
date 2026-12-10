@@ -57,3 +57,11 @@
 - [x] T12. Preparar la demo, revisar accesibilidad y empaquetar
   - Aceptación. Guion de 15 minutos, respaldo, pruebas y comandos de instalación.
   - Comprobado. Se importaron esquema y semilla en MariaDB, se recorrieron 15 casos de página con CGI y se generaron una presentación de ocho diapositivas y el vídeo de respaldo. La comprobación visual en el navegador del aula sigue pendiente.
+
+## Revisión de la entrega
+
+- [x] T13. Mejorar pantallas y ofrecer la demo local interactiva.
+  - Evidencia. Commit previo 5a4d685, con ABRIR-DEMO.html y estilos.
+
+- [x] T14. Unificar la presentación de las pantallas PHP
+  - Aceptación. Cabecera con símbolo de autobús, controles legibles y formularios adaptables.
