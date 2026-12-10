@@ -5,6 +5,8 @@ import subprocess
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 
 url = os.environ.get("BUS_TEST_URL", "http://127.0.0.1:8000")
 options = webdriver.ChromeOptions()
@@ -20,10 +22,15 @@ def field(key):
     return browser.find_element(By.ID, key)
 
 def button(label):
-    browser.find_element(By.XPATH, f"//button[normalize-space(.)='{label}']").click()
+    submit(browser.find_element(By.XPATH, f"//button[normalize-space(.)='{label}']"))
+
+def submit(control):
+    previous_page = browser.find_element(By.TAG_NAME, "html")
+    control.click()
+    WebDriverWait(browser, 10).until(EC.staleness_of(previous_page))
 
 def shown(text):
-    assert text in browser.find_element(By.TAG_NAME, "body").text, text
+    WebDriverWait(browser, 10).until(EC.text_to_be_present_in_element((By.TAG_NAME,"body"),text))
 
 def choose(key, value):
     Select(field(key)).select_by_value(value)
@@ -83,7 +90,7 @@ try:
         shown("Prueba de " + kind)
     visit("/my-reports.php")
     shown("Retraso de 17 min")
-    browser.find_element(By.XPATH,"//article[contains(.,'Prueba de delay')]//button").click()
+    submit(browser.find_element(By.XPATH,"//article[contains(.,'Prueba de delay')]//button"))
     assert "Prueba de delay" not in browser.page_source
     button("Salir")
     print("Viajero: registro, acceso, permisos, publicación de ambos tipos y retirada.")
@@ -114,7 +121,7 @@ try:
     button("Guardar línea")
     shown("(inactiva)")
     visit("/admin/reports.php")
-    browser.find_element(By.XPATH,"//article[contains(.,'Prueba de cancellation')]//button").click()
+    submit(browser.find_element(By.XPATH,"//article[contains(.,'Prueba de cancellation')]//button"))
     shown("Revisión completada")
     assert "Prueba de cancellation" not in browser.page_source
     print("Administración: alta, edición, asociación, desactivación de línea y moderación.")
