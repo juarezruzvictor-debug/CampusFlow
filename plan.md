@@ -71,3 +71,6 @@
 
 - [x] T16. Guiar la elección de sentido y parada
   - Aceptación. Los selectores dependientes se activan al elegir su campo anterior y descartan selecciones incompatibles.
+
+- [x] T17. Mostrar el retraso exacto en Mis avisos
+  - Aceptación. El propietario puede identificar su aviso por minutos antes de retirarlo.
