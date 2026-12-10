@@ -30,8 +30,9 @@
   - Aceptación. Correo único, contraseña con hash y rol inicial user.
   - Comprobado. Se probaron registro, correo duplicado, tres errores de campo, hash, rol y token CSRF.
 
-- [ ] T7. H3 · Iniciar y cerrar sesión según el rol
+- [x] T7. H3 · Iniciar y cerrar sesión según el rol
   - Aceptación. Sesión renovada al entrar y cerrada por POST con CSRF.
+  - Comprobado. Se probó el acceso correcto e incorrecto y la denegación de privilegios administrativos al viajero.
 
 - [ ] T8. H4 · Publicar un retraso o una cancelación
   - Aceptación. Minutos de 1 a 180; cancelación sin minutos; línea activa y parada asociada.

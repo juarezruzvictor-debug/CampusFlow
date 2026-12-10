@@ -31,3 +31,18 @@ function registerUser(PDO $pdo, string $name, string $email, string $password): 
 function fieldError(array $errors,string $key): string {
     return isset($errors[$key]) ? '<span role="alert" class="error">'.h($errors[$key]).'</span>' : '';
 }
+function authenticate(PDO $pdo,string $email,string $password): ?array {
+    $user = query($pdo,'SELECT id,name,role,password_hash FROM users WHERE email=?',[strtolower(trim($email))])->fetch();
+    if (!$user || !password_verify($password,$user['password_hash'])) return null;
+    unset($user['password_hash']);
+    return $user;
+}
+function authorized(?array $user,bool $admin=false): bool {
+    return $user!==null && (!$admin || $user['role']==='admin');
+}
+function requireUser(bool $admin=false): array {
+    $user = $_SESSION['user'] ?? null;
+    if (!$user) urlTo('/login.php');
+    if (!authorized($user,$admin)) { http_response_code(403); exit('Acceso reservado a administración.'); }
+    return $user;
+}

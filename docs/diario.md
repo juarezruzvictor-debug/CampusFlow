@@ -19,3 +19,6 @@ La consulta excluyó el aviso de 130 minutos y devolvió primero el retraso de 1
 
 ## T6 · registrar viajeros con validación en servidor
 Se probaron registro, correo duplicado, tres errores de campo, hash, rol y token CSRF. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T7 · identificar viajeros mediante sesión
+Se probó el acceso correcto e incorrecto y la denegación de privilegios administrativos al viajero. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
