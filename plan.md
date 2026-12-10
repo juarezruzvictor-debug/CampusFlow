@@ -18,8 +18,9 @@
 
 ## Funciones del viajero
 
-- [ ] T4. H1 · Seleccionar línea, sentido y parada
+- [x] T4. H1 · Seleccionar línea, sentido y parada
   - Aceptación. El viajero elige una combinación válida; una parada ajena no produce resultados.
+  - Comprobado. La combinación L1–Estación–Plaza Mayor fue válida y se rechazaron dos trayectos incoherentes.
 
 - [ ] T5. H2 · Consultar incidencias recientes con hora y retraso
   - Aceptación. Orden descendente, ventana de dos horas, estado vacío y fuente visible.

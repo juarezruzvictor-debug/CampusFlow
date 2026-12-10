@@ -10,3 +10,6 @@ El esquema adaptado para pruebas creó cinco tablas y rechazó una asociación s
 
 ## T3 · cargar los trayectos y avisos ficticios
 La semilla produjo dos sentidos de L1, cuatro paradas y tres avisos. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T4 · seleccionar línea, sentido y parada
+La combinación L1–Estación–Plaza Mayor fue válida y se rechazaron dos trayectos incoherentes. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
