@@ -34,8 +34,9 @@
   - Aceptación. Sesión renovada al entrar y cerrada por POST con CSRF.
   - Comprobado. Se probó el acceso correcto e incorrecto y la denegación de privilegios administrativos al viajero.
 
-- [ ] T8. H4 · Publicar un retraso o una cancelación
+- [x] T8. H4 · Publicar un retraso o una cancelación
   - Aceptación. Minutos de 1 a 180; cancelación sin minutos; línea activa y parada asociada.
+  - Comprobado. Se probaron 1, 180, 0 y 181 minutos, cancelación con NULL y parada ajena.
 
 - [ ] T9. H4 · Retirar un aviso propio
   - Aceptación. Un usuario puede retirar los suyos, nunca los de otro.
