@@ -34,8 +34,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T08. Editar y eliminar tareas (H4)
   - Aceptación: Se cambia el título y se elimina una tarea tras confirmar.
   - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
-- [ ] T09. Buscar y filtrar tareas (H5)
+- [x] T09. Buscar y filtrar tareas (H5)
   - Aceptación: La búsqueda y el selector de prioridad muestran solo coincidencias.
+  - Comprobado: HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 
 ## Diseño
 - [ ] T10. Añadir métricas y diseño responsive (H1)
