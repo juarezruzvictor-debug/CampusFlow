@@ -1,0 +1,50 @@
+name: Verificar Bus a Tiempo
+on:
+  push:
+    branches: [main]
+    paths: [historial.bundle]
+permissions:
+  contents: read
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conservar el historial y las ramas originales
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git hash-object historial.bundle)" = "7985bf416fae096d97ca5ba91632771f3a11c557"
+          git bundle verify historial.bundle
+          git fetch ./historial.bundle 'refs/heads/*:refs/remotes/entrega/*'
+          test "$(git rev-parse refs/remotes/entrega/main)" = "913f04e44b059e63b59c0bae5a7954ebcb10fdc5"
+          refs=()
+          while read -r sha name; do
+            refs+=("$sha:$name")
+          done < <(git bundle list-heads historial.bundle)
+          git push --atomic --force-with-lease=refs/heads/main:"$GITHUB_SHA" origin "$GITHUB_SHA:refs/heads/importacion" "${refs[@]}"
+  navegador:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch ./historial.bundle refs/heads/main
+          git checkout --detach FETCH_HEAD
+      - name: Preparar PHP, MySQL y el navegador
+        run: |
+          sudo systemctl start mysql
+          sudo apt-get update -qq
+          sudo apt-get install -y php-cli php-mysql php-mbstring php-sqlite3 php-cgi
+          python -m pip install selenium
+          BUS_SETUP_PASSWORD=root php scripts/install.php
+      - name: Probar las reglas y las páginas
+        run: |
+          php tests/run.php
+          python tests/pages.py "$(command -v php-cgi)"
+      - name: Recorrer las cinco historias en Chrome
+        run: |
+          php -S 127.0.0.1:8000 -t public > "$RUNNER_TEMP/bus-php.log" 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          python tests/navegador.py
