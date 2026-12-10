@@ -1,0 +1,1 @@
+const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');test('Portada HTML en español',()=>{const html=fs.readFileSync('index.html','utf8');assert.match(html,/lang="es"/);assert.match(html,/CampusFlow/);});

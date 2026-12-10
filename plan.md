@@ -1,0 +1,41 @@
+# Plan de CampusFlow
+
+Equipo: Víctor Juárez · Diego Villabaso · Alberto González.
+
+Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar tablero; H2 crear tarea; H3 cambiar estado; H4 editar/eliminar; H5 buscar/filtrar.
+
+
+## Preparación
+- [x] T01. Crear el proyecto y arrancarlo
+  - Aceptación: La portada responde en http://localhost:8000.
+  - Comprobado: HTTP 200; 1 pruebas Node correctas, sintaxis correcta.
+- [ ] T02. Organizar el código y configurar las skills
+  - Aceptación: Existen src, tests y tres carpetas de skills.
+
+## Datos
+- [ ] T03. Definir tareas de ejemplo y modelo (H1)
+  - Aceptación: Se generan seis tareas ficticias, con tres estados válidos.
+- [ ] T04. Guardar y recuperar las tareas (H1)
+  - Aceptación: Guardar una lista y recuperarla devuelve la tarea nueva (prueba de persistencia simulada).
+
+## Funcionalidades
+- [ ] T05. Mostrar el tablero de trabajo (H1)
+  - Aceptación: Se muestran las seis tareas en tres columnas.
+- [ ] T06. Crear tareas con formulario (H2)
+  - Aceptación: Una tarea con título y responsable aparece en Pendientes.
+- [ ] T07. Cambiar el estado de una tarea (H3)
+  - Aceptación: La tarea pasa a En curso y después a Hechas.
+- [ ] T08. Editar y eliminar tareas (H4)
+  - Aceptación: Se cambia el título y se elimina una tarea tras confirmar.
+- [ ] T09. Buscar y filtrar tareas (H5)
+  - Aceptación: La búsqueda y el selector de prioridad muestran solo coincidencias.
+
+## Diseño
+- [ ] T10. Añadir métricas y diseño responsive (H1)
+  - Aceptación: Los contadores cuadran y existe una regla CSS específica para pantallas pequeñas.
+- [ ] T11. Revisar accesibilidad y errores de entrada (H2)
+  - Aceptación: El formulario tiene etiquetas, rechaza un título en blanco y recupera el foco al cerrar (DOM simulado).
+
+## Cierre
+- [ ] T12. Completar documentación y preparar la exposición
+  - Aceptación: README, SKILLS, guion, diario y pruebas están presentes; la demo sigue funcionando.

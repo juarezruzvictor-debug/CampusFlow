@@ -1,0 +1,7 @@
+# Diario de desarrollo
+
+Registro real de la sesión automatizada. No representa ocho sesiones ni revisiones humanas. Rotación del equipo pendiente. Incidencia T01: Chromium devolvió ERR_BLOCKED_BY_ADMINISTRATOR al navegar al servidor local; se sustituyeron las pruebas de navegador por HTTP y DOM simulado. Incidencia T08: la prueba simulada no reconocía etiquetas h2 en su analizador; se amplió la expresión regular a etiquetas alfanuméricas. Falta validar visualmente, Escape real y adaptación en un navegador sin esa restricción.
+
+| Tarea | Archivos/acción | Resultado | Revisión |
+|---|---|---|---|
+| T01 | Servidor, HTML, comandos, instrucciones y plan | HTTP 200; 1 pruebas Node correctas, sintaxis correcta. | Pendiente de revisión humana |
