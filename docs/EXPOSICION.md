@@ -8,7 +8,7 @@
 **2–5 min.** Abre AGENTS.md. «Este archivo es el manual que sigue el agente. Contiene las tecnologías, modelo de datos, estructura, diseño y límites. Las nueve reglas obligan a trabajar de una en una, explicar qué se va a hacer, comprobar cada cambio, repetir las pruebas, marcar la tarea, hacer un commit, detenerse si no se resuelve en tres intentos, preguntar cuando falten decisiones y no instalar dependencias sin permiso. Se añadió una regla para registrar honestamente el bloqueo del navegador y usar pruebas simuladas sin confundirlas con una revisión visual.» Señala los comandos `npm start`, `npm test` y `npm run check`.
 
 ## Diego · 5:00–10:00 (plan, proceso y skills)
-**5–8 min.** Abre plan.md y luego ejecuta `git log --oneline`. «Hay 14 tareas, desde crear la estructura hasta el HTML autónomo. Cada una tiene criterio de aceptación, comprobación y commit. Por ejemplo, T06 crea una tarea y verifica que aparece en Pendientes. En T08 falló el analizador de la prueba simulada: no reconocía etiquetas h2; se corrigió para admitir números. También hubo un bloqueo del navegador, registrado en el diario. Tras el problema de abrir archivos desde el ZIP se añadió una versión autónoma, T14, con todos los recursos integrados.» No atribuyas a los compañeros pruebas que hizo el agente; explica qué habéis comprobado vosotros realmente.
+**5–8 min.** Abre plan.md y luego ejecuta `git log --oneline`. «Hay 17 tareas, desde crear la estructura hasta el HTML autónomo. Cada una tiene criterio de aceptación, comprobación y commit. Por ejemplo, T06 crea una tarea y verifica que aparece en Pendientes. En T08 falló el analizador de la prueba simulada: no reconocía etiquetas h2; se corrigió para admitir números. También hubo un bloqueo del navegador, registrado en el diario. Tras el problema de abrir archivos desde el ZIP se añadió una versión autónoma, T14, con todos los recursos integrados.» No atribuyas a los compañeros pruebas que hizo el agente; explica qué habéis comprobado vosotros realmente.
 
 **8–10 min.** Abre SKILLS.md. «Una skill es una instrucción especializada. Usamos tres propuestas propias: pruebas, accesibilidad y diseño. La primera orientó la prueba de creación, filtro y cambio de estado; la segunda pide etiquetas y foco visible; la tercera mantiene la paleta y las tarjetas adaptables. En T13 comprobamos que combinar prioridad alta con Diego muestra una tarea y que reiniciar vuelve a seis. El equipo debe revisar y adoptar las skills.»
 
@@ -35,3 +35,10 @@
 
 ## Antes de exponer
 Revisad juntos el proyecto y practicad la demo. Cotejad la ficha previa (no facilitada al agente), revisad y adoptad una skill, comprobad el aspecto real y la persistencia, grabad un respaldo y subid el repositorio a GitHub. Este guion propone el reparto; no acredita una presentación realizada ni revisión humana.
+
+## Novedades 2.0 para enseñar en la demo
+- Mostrar la carga de trabajo por integrante antes y después de completar una tarea.
+- Alternar entre Tablero y Lista y filtrar por Vencidas o Próximas.
+- Para mostrar una vencida, crear una tarea con fecha anterior a hoy, filtrar y completarla: ya no cuenta como vencida.
+- Explicar que los datos siguen siendo locales, no compartidos en tiempo real.
+- Las pruebas automáticas verifican fechas, carga de trabajo, filtros y alternancia de vista mediante DOM simulado. No sustituyen la comprobación en Chrome.

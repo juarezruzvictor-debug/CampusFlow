@@ -20,7 +20,7 @@ HTML5, CSS3 y JavaScript ES2022; Node.js 22 (sin paquetes externos); Git 2.x; na
 - Archivos obligatorios en la raíz: AGENTS.md, plan.md, SKILLS.md y README.md.
 
 ## 8. Diseño visual
-Azul noche #14243c, fondo #f2f5fb, blanco #ffffff, índigo #5045d9 y verde #137b60. Tipografía Segoe UI/sistema. Tarjetas, columnas de estado, métricas y diseño adaptable. Etiquetas visibles, foco claro y sin depender solo del color.
+Azul noche #14243c, fondo #f2f5fb, blanco #ffffff, índigo #5045d9 y verde #137b60. Tipografía Segoe UI/sistema. Tarjetas, columnas de estado, métricas, vista lista, carga de trabajo por integrante, etiquetas de vencimiento y diseño adaptable. Los vencimientos usan fechas locales y excluyen tareas completadas. Etiquetas visibles, foco claro y sin depender solo del color.
 
 ## 9. Código y commits
 Nombres claros, funciones pequeñas, comentarios en español cuando aporten contexto. Usar `textContent` para texto introducido por usuarios. Un commit por tarea: `feat(Txx): descripción` o `docs(Txx): descripción`. No atribuir commits del agente a integrantes humanos.

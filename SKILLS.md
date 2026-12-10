@@ -8,3 +8,5 @@ Las tres instrucciones son originales de esta entrega, generadas por el agente c
 | [diseno](skills/diseno/SKILL.md) | Propia propuesta | Jerarquía, tarjetas, métricas, adaptación | T05, T10 | Se comprobó el número de columnas y la regla CSS para móvil; falta prueba visual real. |
 
 En T13–T14 se reutilizaron las tres instrucciones: regresión del filtro combinado y reinicio, controles etiquetados y foco CSS, y diseño sin recursos externos. Se añadió una prueba de igualdad de recursos del HTML autónomo. La revisión visual sigue pendiente.
+
+En T15–T17: pruebas de límites de fechas y carga de trabajo, regresión DOM del filtro y cambio de vista, controles etiquetados con aria-pressed y reglas responsive. La comprobación de contraste visual y teclado en navegador real sigue pendiente.

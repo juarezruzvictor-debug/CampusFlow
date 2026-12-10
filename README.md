@@ -2,7 +2,7 @@
 
 **Equipo:** Víctor Juárez · Diego Villabaso · Alberto González
 
-CampusFlow es un tablero para organizar entregas de clase. Incluye seis tareas ficticias, altas, edición, borrado, cambios de estado, filtros por responsable y prioridad, reinicio de demo, métricas y guardado local. No requiere internet ni dependencias.
+CampusFlow es un tablero para organizar entregas de clase. Incluye seis tareas ficticias, altas, edición, borrado, cambios de estado, filtros por responsable y prioridad, reinicio de demo, métricas, vista lista, carga de trabajo por integrante, avisos de vencimiento, filtro de fechas y guardado local. No requiere internet ni dependencias.
 
 ## Abrir directamente (sin instalar nada)
 
@@ -24,6 +24,9 @@ Si PowerShell bloquea `npm.ps1`, usa `npm.cmd start` o abre una terminal CMD. Ta
 3. Pulsar Avanzar dos veces y comprobar el progreso (H3).
 4. Editar y buscar la tarea, luego eliminarla (H4–H5).
 5. Recargar para comprobar la persistencia. Para reiniciar los ejemplos, pulsa **Reiniciar demo** y confirma. Puedes filtrar también por responsable.
+
+## Novedades 2.0
+Alterna entre Tablero y Lista con los botones del panel. Usa Todas las fechas para encontrar tareas vencidas o próximas (hasta tres días). La carga de trabajo muestra cuántas tareas tiene cada integrante y cuántas ha terminado; no cambia con los filtros. Los cambios se guardan en localStorage, no se sincronizan entre ordenadores.
 
 ## Entrega
 AGENTS.md, plan.md, SKILLS.md, código, pruebas, diario y guion de 15 minutos. El historial Git es real y local, creado por el agente durante esta ejecución. Para entregar un repositorio remoto, cread uno vacío en GitHub y ejecutad `git remote add origin URL_DEL_REPOSITORIO` y `git push -u origin main` (sustituid la URL). No se ha publicado ni verificado una revisión humana. Chromium del entorno bloqueó la navegación; se verificaron HTTP, sintaxis y lógica con DOM simulado. Falta comprobar la apariencia y el funcionamiento en un Chrome real, incluida la recarga y Escape.
