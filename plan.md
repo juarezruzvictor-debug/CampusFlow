@@ -58,3 +58,12 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T14. (H1) Crear una versión autónoma y actualizar la guía
   - Aceptación: el HTML autónomo contiene los mismos estilos y scripts que la versión de desarrollo, sin recursos externos; pruebas y comandos documentados.
   - Comprobado: npm run build, 4 pruebas Node (incluida igualdad de recursos del HTML), DOM simulado y sintaxis correctos; apertura visual real pendiente.
+
+## Versión 2.0
+- [x] T15. (H1, H5) Mostrar vencimientos y filtrar por fechas
+  - Aceptación: las tareas vencidas y próximas aparecen etiquetadas y el filtro permite encontrarlas; las completadas no cuentan como vencidas.
+  - Comprobado: 5 pruebas Node, DOM simulado con vencimiento y reinicio, sintaxis, build y HTTP correctos.
+- [ ] T16. (H1, H5) Añadir vista lista y carga de trabajo por integrante
+  - Aceptación: el selector alterna vistas sin perder filtros y las métricas por integrante se actualizan con los cambios.
+- [ ] T17. (H1) Renovar la interfaz y regenerar la demo autónoma
+  - Aceptación: estilos adaptables, foco visible, recursos locales y documentación actualizada; build y pruebas sin errores.
