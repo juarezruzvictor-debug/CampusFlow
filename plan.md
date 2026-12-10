@@ -28,8 +28,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T06. Crear tareas con formulario (H2)
   - Aceptación: Una tarea con título y responsable aparece en Pendientes.
   - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
-- [ ] T07. Cambiar el estado de una tarea (H3)
+- [x] T07. Cambiar el estado de una tarea (H3)
   - Aceptación: La tarea pasa a En curso y después a Hechas.
+  - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 - [ ] T08. Editar y eliminar tareas (H4)
   - Aceptación: Se cambia el título y se elimina una tarea tras confirmar.
 - [ ] T09. Buscar y filtrar tareas (H5)
