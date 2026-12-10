@@ -48,8 +48,9 @@
   - Aceptación. Crear, editar y desactivar líneas; crear, editar y asociar paradas en orden.
   - Comprobado. Se creó una línea, se rechazó un duplicado, se vinculó una parada y se comprobó la desactivación.
 
-- [ ] T11. H5 · Moderar avisos como administrador
+- [x] T11. H5 · Moderar avisos como administrador
   - Aceptación. Solo el administrador retira un aviso ajeno.
+  - Comprobado. Se denegó la moderación al viajero y el aviso retirado por administración desapareció de la consulta.
 
 ## Cierre
 

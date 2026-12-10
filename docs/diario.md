@@ -31,3 +31,6 @@ La retirada ajena falló, la del propietario tuvo éxito y el segundo intento no
 
 ## T10 · administrar líneas, sentidos y paradas
 Se creó una línea, se rechazó un duplicado, se vinculó una parada y se comprobó la desactivación. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T11 · moderar avisos con el rol administrador
+Se denegó la moderación al viajero y el aviso retirado por administración desapareció de la consulta. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.

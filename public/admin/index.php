@@ -9,7 +9,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
 $lines=query($pdo,'SELECT * FROM `lines` ORDER BY code,direction')->fetchAll();
 $stops=query($pdo,'SELECT * FROM stops ORDER BY code')->fetchAll();
 $links=query($pdo,'SELECT l.code,l.direction,s.name,ls.stop_order FROM line_stops ls JOIN `lines` l ON l.id=ls.line_id JOIN stops s ON s.id=ls.stop_id ORDER BY l.code,l.direction,ls.stop_order')->fetchAll();
-startPage('Administración'); ?><h1>Administración de la red</h1>
+startPage('Administración'); ?><h1>Administración de la red</h1><a href="/admin/reports.php">Moderar avisos publicados</a>
 <?php if (isset($_GET['saved'])): ?><p role="status">Cambios guardados.</p><?php endif; ?>
 <?php foreach (['line'=>'Líneas y sentidos','stop'=>'Paradas'] as $mode=>$title):
 $rows=$mode==='line'?$lines:$stops;
