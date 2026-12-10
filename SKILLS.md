@@ -1,0 +1,8 @@
+# Skills utilizadas
+Las tres instrucciones son originales de esta entrega, generadas por el agente como propuesta para el equipo (no descargadas). Se aplicaron los criterios indicados durante la implementación y comprobación; queda que el equipo revise y adopte al menos una como propia.
+
+| Skill | Origen | Para qué se usó | Tareas | Efecto observado |
+|---|---|---|---|---|
+| [pruebas](skills/pruebas/SKILL.md) | Propia propuesta | Casos Node y regresión DOM simulada | T03–T12 | Se comprobó el modelo, búsqueda, persistencia y flujos en DOM simulado. |
+| [accesibilidad](skills/accesibilidad/SKILL.md) | Propia propuesta | Etiquetas y teclado | T06, T11 | Se verificó el rechazo de título en blanco y retorno del foco simulado; Escape real pendiente. No es una auditoría WCAG completa. |
+| [diseno](skills/diseno/SKILL.md) | Propia propuesta | Jerarquía, tarjetas, métricas, adaptación | T05, T10 | Se comprobó el número de columnas y la regla CSS para móvil; falta prueba visual real. |

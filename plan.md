@@ -47,5 +47,6 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
   - Comprobado: HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 
 ## Cierre
-- [ ] T12. Completar documentación y preparar la exposición
+- [x] T12. Completar documentación y preparar la exposición
   - Aceptación: README, SKILLS, guion, diario y pruebas están presentes; la demo sigue funcionando.
+  - Comprobado: HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
