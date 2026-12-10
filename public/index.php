@@ -15,6 +15,7 @@ $stopId = (int)($_GET['stop'] ?? 0);
 <?php if (isset($_GET['line'])):
 if (!validRoute($pdo,$lineId,$stopId,$code)): ?><p class="error">Selecciona una parada que pertenezca a esa línea y sentido.</p>
 <?php else: ?><h2>Avisos de tu parada</h2>
+<p class="trayecto"><strong><?= h($code) ?></strong> <?= h(current(array_column(array_filter($lines, fn($l)=>(int)$l['id']===$lineId),'direction'))) ?> · <?= h(current(array_column(array_filter($stops, fn($s)=>(int)$s['id']===$stopId),'name'))) ?></p>
 <?php $items = recentReports($pdo,$lineId,$stopId); if (!$items): ?>
 <p class="panel">No hay avisos recientes. Esto no garantiza que el autobús llegue puntual.</p>
 <?php endif; foreach ($items as $item): ?><article>

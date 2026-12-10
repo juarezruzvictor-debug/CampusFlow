@@ -65,3 +65,6 @@
 
 - [x] T14. Unificar la presentación de las pantallas PHP
   - Aceptación. Cabecera con símbolo de autobús, controles legibles y formularios adaptables.
+
+- [x] T15. Identificar el trayecto encima de sus avisos
+  - Aceptación. La consulta identifica línea, sentido y parada incluso cuando no hay avisos.
