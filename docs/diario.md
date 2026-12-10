@@ -28,3 +28,6 @@ Se probaron 1, 180, 0 y 181 minutos, cancelación con NULL y parada ajena. Se re
 
 ## T9 · retirar únicamente los avisos propios
 La retirada ajena falló, la del propietario tuvo éxito y el segundo intento no alteró el estado. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T10 · administrar líneas, sentidos y paradas
+Se creó una línea, se rechazó un duplicado, se vinculó una parada y se comprobó la desactivación. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.

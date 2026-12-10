@@ -44,8 +44,9 @@
 
 ## Administración
 
-- [ ] T10. H5 · Gestionar líneas, paradas y asociaciones
+- [x] T10. H5 · Gestionar líneas, paradas y asociaciones
   - Aceptación. Crear, editar y desactivar líneas; crear, editar y asociar paradas en orden.
+  - Comprobado. Se creó una línea, se rechazó un duplicado, se vinculó una parada y se comprobó la desactivación.
 
 - [ ] T11. H5 · Moderar avisos como administrador
   - Aceptación. Solo el administrador retira un aviso ajeno.
