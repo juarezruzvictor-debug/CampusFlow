@@ -7,3 +7,6 @@ Servidor PHP iniciado con public como raíz y escape HTML verificado. Se repitie
 
 ## T2 · crear el esquema y la conexión PDO
 El esquema adaptado para pruebas creó cinco tablas y rechazó una asociación sin línea ni parada. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T3 · cargar los trayectos y avisos ficticios
+La semilla produjo dos sentidos de L1, cuatro paradas y tres avisos. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.

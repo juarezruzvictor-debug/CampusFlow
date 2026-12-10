@@ -12,8 +12,9 @@
   - Aceptación. Cinco tablas y relación compuesta de trayecto.
   - Comprobado. El esquema adaptado para pruebas creó cinco tablas y rechazó una asociación sin línea ni parada.
 
-- [ ] T3. Cargar líneas, paradas y avisos ficticios
+- [x] T3. Cargar líneas, paradas y avisos ficticios
   - Aceptación. Dos sentidos, varias paradas y avisos de prueba vigentes y antiguos.
+  - Comprobado. La semilla produjo dos sentidos de L1, cuatro paradas y tres avisos.
 
 ## Funciones del viajero
 
