@@ -69,3 +69,8 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T17. (H1) Renovar la interfaz y regenerar la demo autónoma
   - Aceptación: estilos adaptables, foco visible, recursos locales y documentación actualizada; build y pruebas sin errores.
   - Comprobado: 6 pruebas Node, DOM simulado, build, sintaxis y HTTP de portada y CSS correctos; revisión visual real pendiente.
+
+## Versión 3.0
+- [x] T18. (H1) Rediseñar la portada, navegación y tablero
+  - Aceptación: navegación mediante enlaces a las secciones, tablero y tarjetas con nueva jerarquía, CSS adaptable y demo autónoma sin dependencias.
+  - Comprobado: npm run build, 6 pruebas Node, flujos DOM simulados y npm run check correctos. Revisión visual pendiente.

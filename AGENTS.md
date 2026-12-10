@@ -55,3 +55,6 @@ Si el navegador gestionado impide navegar (ERR_BLOCKED_BY_ADMINISTRATOR), no elu
 
 ## Skills
 Leer `skills/pruebas/SKILL.md` al añadir lógica o pruebas; `skills/accesibilidad/SKILL.md` al editar interfaz y formularios; `skills/diseno/SKILL.md` al crear tablero, tarjetas o métricas. Son propuestas propias generadas para revisión del equipo.
+
+## Diseño 3.0
+Mantener la nueva identidad con azul noche, violeta, lavanda y superficies neutras. Priorizar el tablero y colocar la carga de trabajo debajo; los enlaces de navegación llevan a secciones reales. Usar SVG local y variables CSS sin dependencias.
