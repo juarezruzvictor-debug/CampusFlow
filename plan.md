@@ -26,8 +26,9 @@
   - Aceptación. Orden descendente, ventana de dos horas, estado vacío y fuente visible.
   - Comprobado. La consulta excluyó el aviso de 130 minutos y devolvió primero el retraso de 12 minutos.
 
-- [ ] T6. H3 · Registrar cuentas y validar los datos
+- [x] T6. H3 · Registrar cuentas y validar los datos
   - Aceptación. Correo único, contraseña con hash y rol inicial user.
+  - Comprobado. Se probaron registro, correo duplicado, tres errores de campo, hash, rol y token CSRF.
 
 - [ ] T7. H3 · Iniciar y cerrar sesión según el rol
   - Aceptación. Sesión renovada al entrar y cerrada por POST con CSRF.

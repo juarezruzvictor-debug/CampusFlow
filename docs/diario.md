@@ -16,3 +16,6 @@ La combinación L1–Estación–Plaza Mayor fue válida y se rechazaron dos tra
 
 ## T5 · consultar incidencias recientes por trayecto
 La consulta excluyó el aviso de 130 minutos y devolvió primero el retraso de 12 minutos. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T6 · registrar viajeros con validación en servidor
+Se probaron registro, correo duplicado, tres errores de campo, hash, rol y token CSRF. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
