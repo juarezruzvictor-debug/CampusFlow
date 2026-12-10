@@ -25,3 +25,6 @@ Se probó el acceso correcto e incorrecto y la denegación de privilegios admini
 
 ## T8 · publicar retrasos y cancelaciones
 Se probaron 1, 180, 0 y 181 minutos, cancelación con NULL y parada ajena. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T9 · retirar únicamente los avisos propios
+La retirada ajena falló, la del propietario tuvo éxito y el segundo intento no alteró el estado. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.

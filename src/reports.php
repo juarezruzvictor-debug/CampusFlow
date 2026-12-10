@@ -19,3 +19,6 @@ function createReport(PDO $pdo,int $userId,array $data): array {
         [$userId,$lineId,$stopId,$type,$type==='delay'?$minutes:null,$text]);
     return [];
 }
+function removeOwnReport(PDO $pdo,int $id,int $userId): bool {
+    return query($pdo,"UPDATE reports SET status='removed' WHERE id=? AND user_id=? AND status='visible'",[$id,$userId])->rowCount()===1;
+}

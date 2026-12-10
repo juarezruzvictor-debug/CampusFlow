@@ -38,8 +38,9 @@
   - Aceptación. Minutos de 1 a 180; cancelación sin minutos; línea activa y parada asociada.
   - Comprobado. Se probaron 1, 180, 0 y 181 minutos, cancelación con NULL y parada ajena.
 
-- [ ] T9. H4 · Retirar un aviso propio
+- [x] T9. H4 · Retirar un aviso propio
   - Aceptación. Un usuario puede retirar los suyos, nunca los de otro.
+  - Comprobado. La retirada ajena falló, la del propietario tuvo éxito y el segundo intento no alteró el estado.
 
 ## Administración
 
