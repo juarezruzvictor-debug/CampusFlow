@@ -1,0 +1,47 @@
+# Plan de desarrollo · Bus a Tiempo
+
+## Preparación
+
+- [ ] T1. Arrancar la portada PHP y servir únicamente public/
+  - Aceptación. Portada válida y servidor iniciado.
+
+## Datos
+
+- [ ] T2. Crear el esquema relacional y las restricciones de integridad
+  - Aceptación. Cinco tablas y relación compuesta de trayecto.
+
+- [ ] T3. Cargar líneas, paradas y avisos ficticios
+  - Aceptación. Dos sentidos, varias paradas y avisos de prueba vigentes y antiguos.
+
+## Funciones del viajero
+
+- [ ] T4. H1 · Seleccionar línea, sentido y parada
+  - Aceptación. El viajero elige una combinación válida; una parada ajena no produce resultados.
+
+- [ ] T5. H2 · Consultar incidencias recientes con hora y retraso
+  - Aceptación. Orden descendente, ventana de dos horas, estado vacío y fuente visible.
+
+- [ ] T6. H3 · Registrar cuentas y validar los datos
+  - Aceptación. Correo único, contraseña con hash y rol inicial user.
+
+- [ ] T7. H3 · Iniciar y cerrar sesión según el rol
+  - Aceptación. Sesión renovada al entrar y cerrada por POST con CSRF.
+
+- [ ] T8. H4 · Publicar un retraso o una cancelación
+  - Aceptación. Minutos de 1 a 180; cancelación sin minutos; línea activa y parada asociada.
+
+- [ ] T9. H4 · Retirar un aviso propio
+  - Aceptación. Un usuario puede retirar los suyos, nunca los de otro.
+
+## Administración
+
+- [ ] T10. H5 · Gestionar líneas, paradas y asociaciones
+  - Aceptación. Crear, editar y desactivar líneas; crear, editar y asociar paradas en orden.
+
+- [ ] T11. H5 · Moderar avisos como administrador
+  - Aceptación. Solo el administrador retira un aviso ajeno.
+
+## Cierre
+
+- [ ] T12. Preparar la demo, revisar accesibilidad y empaquetar
+  - Aceptación. Guion de 15 minutos, respaldo, pruebas y comandos de instalación.
