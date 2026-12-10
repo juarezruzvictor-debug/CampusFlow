@@ -47,3 +47,8 @@ Los avisos iniciales caducan dos horas después de su publicación. Si montaste 
 | H4 Publicar y retirar avisos propios | public/report-create.php, public/my-reports.php, src/reports.php |
 | H5 Mantener catálogo y moderar | public/admin/, src/catalog.php, src/moderation.php |
 Para probar sin servidor, abre ABRIR-DEMO.html con doble clic. Esta demo local permite consultar, publicar y retirar avisos ficticios. Las cuentas y la administración están en la aplicación PHP.
+
+## Verificación con navegador
+En una instalación de prueba recién sembrada, con Chrome, ChromeDriver, Python y Selenium disponibles, ejecuta python tests/navegador.py desde la raíz con el servidor en el puerto 8000. Crea y modifica únicamente datos ficticios de esa instalación.
+
+Repositorio: https://github.com/juarezruzvictor-debug/bus-a-tiempo . La rama main contiene Bus a Tiempo. La rama archivo-campusflow/main conserva intacto el historial del proyecto de partida.

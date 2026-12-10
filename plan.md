@@ -80,3 +80,6 @@
 
 - [x] T19. Preparar la exposición de 15 minutos para los tres integrantes
   - Aceptación. La ficha se conserva y el guion y las diapositivas reparten las cinco partes evaluadas.
+
+- [x] T20. Incorporar el recorrido reproducible de navegador y verificar la correspondencia del historial.
+  - Aceptación. tests/navegador.py recorre las cinco historias en una instalación de prueba; cada tarea tiene un cambio de contenido distinto en Git.
