@@ -13,3 +13,11 @@ test('vencimientos: pasado, hoy, tres días, futuro y tarea terminada',()=>{
   assert.equal(m.deadline({...t,status:'done'},now),'none');
   assert.equal(m.deadline({...t,due:''},now),'none');
 });
+
+test('carga de trabajo por persona se actualiza al cambiar el estado',()=>{
+ const m=require('../src/model.js'),tasks=m.seed();
+ assert.equal(m.workload(tasks).find(x=>x.owner==='Diego').active,2);
+ tasks.find(t=>t.owner==='Diego').status='done';
+ assert.equal(m.workload(tasks).find(x=>x.owner==='Diego').done,1);
+ assert.equal(m.workload([]).every(x=>x.total===0&&x.active===0),true);
+});

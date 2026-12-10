@@ -63,7 +63,8 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T15. (H1, H5) Mostrar vencimientos y filtrar por fechas
   - Aceptación: las tareas vencidas y próximas aparecen etiquetadas y el filtro permite encontrarlas; las completadas no cuentan como vencidas.
   - Comprobado: 5 pruebas Node, DOM simulado con vencimiento y reinicio, sintaxis, build y HTTP correctos.
-- [ ] T16. (H1, H5) Añadir vista lista y carga de trabajo por integrante
+- [x] T16. (H1, H5) Añadir vista lista y carga de trabajo por integrante
   - Aceptación: el selector alterna vistas sin perder filtros y las métricas por integrante se actualizan con los cambios.
+  - Comprobado: 6 pruebas Node, actualización del modelo, cambio de vista y filtros en DOM simulado; build, sintaxis y HTTP correctos.
 - [ ] T17. (H1) Renovar la interfaz y regenerar la demo autónoma
   - Aceptación: estilos adaptables, foco visible, recursos locales y documentación actualizada; build y pruebas sin errores.

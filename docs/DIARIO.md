@@ -20,3 +20,4 @@ Registro real de la sesión automatizada. No representa ocho sesiones ni revisio
 | T14 | HTML autónomo, build.js, prueba de recursos y guion repartido | 4 pruebas Node, DOM simulado y sintaxis correctos; build correcto | Apertura visual y revisión humana pendientes |
 
 | T15 | Vencimientos y filtro por fechas | 5 pruebas Node, DOM simulado, build, sintaxis y HTTP | Pendiente de revisión humana |
+| T16 | Vista lista y carga de trabajo | 6 pruebas Node, DOM simulado, build, sintaxis y HTTP | Pendiente de revisión humana |

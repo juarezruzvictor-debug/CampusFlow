@@ -19,6 +19,9 @@ const Model = (() => {
     const limit = new Date(now); limit.setDate(limit.getDate()+3);
     return task.due <= localDate(limit) ? 'soon' : 'later';
   }
-  return {owners,statuses,priorities,seed,filter,localDate,deadline};
+  function workload(tasks) {
+    return owners.map(owner=>{const assigned=tasks.filter(t=>t.owner===owner);const done=assigned.filter(t=>t.status==='done').length;return {owner,total:assigned.length,done,active:assigned.length-done};});
+  }
+  return {owners,statuses,priorities,seed,filter,localDate,deadline,workload};
 })();
 if(typeof module!=='undefined') module.exports=Model;
