@@ -11,3 +11,4 @@ Registro real de la sesión automatizada. No representa ocho sesiones ni revisio
 | T05 | Interfaz y tablero con seis tarjetas | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
 | T06 | Formulario de alta y persistencia | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
 | T07 | Cambio de estado y regresión de alta | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
+| T08 | Editar y borrar con confirmación | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |

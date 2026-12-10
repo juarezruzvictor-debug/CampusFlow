@@ -31,8 +31,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T07. Cambiar el estado de una tarea (H3)
   - Aceptación: La tarea pasa a En curso y después a Hechas.
   - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
-- [ ] T08. Editar y eliminar tareas (H4)
+- [x] T08. Editar y eliminar tareas (H4)
   - Aceptación: Se cambia el título y se elimina una tarea tras confirmar.
+  - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 - [ ] T09. Buscar y filtrar tareas (H5)
   - Aceptación: La búsqueda y el selector de prioridad muestran solo coincidencias.
 
