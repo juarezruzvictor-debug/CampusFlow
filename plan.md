@@ -2,8 +2,9 @@
 
 ## Preparación
 
-- [ ] T1. Arrancar la portada PHP y servir únicamente public/
+- [x] T1. Arrancar la portada PHP y servir únicamente public/
   - Aceptación. Portada válida y servidor iniciado.
+  - Comprobado. Servidor PHP iniciado con public como raíz y escape HTML verificado.
 
 ## Datos
 
