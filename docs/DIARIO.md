@@ -14,3 +14,4 @@ Registro real de la sesión automatizada. No representa ocho sesiones ni revisio
 | T08 | Editar y borrar con confirmación | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
 | T09 | Búsqueda, filtro y pruebas de modelo | HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
 | T10 | Métricas, estilo y regla responsive | HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
+| T11 | Etiquetas, título accesible y foco simulado | HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
