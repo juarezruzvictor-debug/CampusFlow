@@ -39,8 +39,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
   - Comprobado: HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 
 ## Diseño
-- [ ] T10. Añadir métricas y diseño responsive (H1)
+- [x] T10. Añadir métricas y diseño responsive (H1)
   - Aceptación: Los contadores cuadran y existe una regla CSS específica para pantallas pequeñas.
+  - Comprobado: HTTP 200; 3 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 - [ ] T11. Revisar accesibilidad y errores de entrada (H2)
   - Aceptación: El formulario tiene etiquetas, rechaza un título en blanco y recupera el foco al cerrar (DOM simulado).
 
