@@ -6,3 +6,5 @@ Las tres instrucciones son originales de esta entrega, generadas por el agente c
 | [pruebas](skills/pruebas/SKILL.md) | Propia propuesta | Casos Node y regresión DOM simulada | T03–T12 | Se comprobó el modelo, búsqueda, persistencia y flujos en DOM simulado. |
 | [accesibilidad](skills/accesibilidad/SKILL.md) | Propia propuesta | Etiquetas y teclado | T06, T11 | Se verificó el rechazo de título en blanco y retorno del foco simulado; Escape real pendiente. No es una auditoría WCAG completa. |
 | [diseno](skills/diseno/SKILL.md) | Propia propuesta | Jerarquía, tarjetas, métricas, adaptación | T05, T10 | Se comprobó el número de columnas y la regla CSS para móvil; falta prueba visual real. |
+
+En T13–T14 se reutilizaron las tres instrucciones: regresión del filtro combinado y reinicio, controles etiquetados y foco CSS, y diseño sin recursos externos. Se añadió una prueba de igualdad de recursos del HTML autónomo. La revisión visual sigue pendiente.

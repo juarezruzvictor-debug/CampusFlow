@@ -15,7 +15,7 @@ HTML5, CSS3 y JavaScript ES2022; Node.js 22 (sin paquetes externos); Git 2.x; na
 `Task`: `id` (cadena única), `title` (1–80 caracteres), `description` (máx. 240), `owner` (Víctor, Diego o Alberto), `priority` (alta, media, baja), `status` (todo, doing, done), `due` (fecha ISO o vacía). Lista JSON bajo `campusflow.tasks.v1` en localStorage. Ejemplos ficticios.
 
 ## 7. Estructura
-- `index.html`: interfaz; `src/styles.css`: diseño; `src/model.js`: lógica pura; `src/app.js`: DOM y persistencia.
+- `ABRIR-CAMPUSFLOW.html`: demo autónoma generada por `build.js`; `index.html`: interfaz; `src/styles.css`: diseño; `src/model.js`: lógica pura; `src/app.js`: DOM y persistencia.
 - `server.js`: servidor; `tests/`: pruebas; `skills/`: instrucciones reutilizables; `docs/`: guion y diario.
 - Archivos obligatorios en la raíz: AGENTS.md, plan.md, SKILLS.md y README.md.
 
@@ -29,6 +29,7 @@ Nombres claros, funciones pequeñas, comentarios en español cuando aporten cont
 - Instalar: `node --version` (Node 22; no hay dependencias).
 - Arrancar: `npm start` → http://localhost:8000
 - Pruebas: `npm test` (Node test runner).
+- Compilar demo autónoma: `npm run build`.
 - Comprobación estática: `npm run check` (sin compilación, app estática).
 - Historial: `git log --oneline`.
 

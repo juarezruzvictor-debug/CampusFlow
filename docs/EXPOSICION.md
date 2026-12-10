@@ -1,30 +1,37 @@
-# CampusFlow · Guion de 15 minutos
+# CampusFlow · Guion de exposición (15 minutos)
 
-Víctor Juárez · Diego Villabaso · Alberto González
+**Víctor Juárez · Diego Villabaso · Alberto González**
 
-## 0:00–2:00 · Víctor — El proyecto
-«Nos centramos en organizar el trabajo de un equipo de estudiantes. CampusFlow reúne tareas y responsables en un tablero. Podemos consultar qué falta, crear tareas y moverlas hasta completarlas. Los datos son ficticios y se guardan en el navegador; no se necesita cuenta ni servidor de base de datos.» Mostrad la portada.
+## Víctor · 0:00–5:00 (proyecto y AGENTS.md)
+**0–2 min.** «CampusFlow nace para resolver un problema habitual en los trabajos en grupo: no saber quién hace cada tarea ni cuánto falta para terminar. Es un tablero Kanban, parecido a Trello. Tiene tres estados: Pendientes, En curso y Hechas. Cada tarea tiene responsable, prioridad y fecha límite. Podemos ver el progreso del equipo. Es una demo local; no es una plataforma multiusuario ni usa IA dentro de la aplicación. La IA nos ayuda a desarrollarla.»
 
-## 2:00–5:00 · Diego — AGENTS.md
-«El AGENTS.md fija el proyecto, datos, tecnologías, estructura, diseño y límites. Incluye nueve reglas: trabajar una tarea, explicar los cambios, comprobar, volver a probar, marcar, hacer commit, detenerse tras tres intentos, consultar dudas y no cambiar dependencias. Usamos Node sin paquetes externos para que sea fácil arrancarlo. No afirmamos haber seguido sesiones humanas que no se han realizado.» Mostrad AGENTS.md y los comandos.
+**2–5 min.** Abre AGENTS.md. «Este archivo es el manual que sigue el agente. Contiene las tecnologías, modelo de datos, estructura, diseño y límites. Las nueve reglas obligan a trabajar de una en una, explicar qué se va a hacer, comprobar cada cambio, repetir las pruebas, marcar la tarea, hacer un commit, detenerse si no se resuelve en tres intentos, preguntar cuando falten decisiones y no instalar dependencias sin permiso. Se añadió una regla para registrar honestamente el bloqueo del navegador y usar pruebas simuladas sin confundirlas con una revisión visual.» Señala los comandos `npm start`, `npm test` y `npm run check`.
 
-## 5:00–8:00 · Alberto — Plan y proceso
-«El plan tiene doce tareas, divididas en preparación, datos, funcionalidades, diseño y cierre. Las casillas se marcaron tras ejecutar las pruebas, el servidor y las comprobaciones en DOM simulado. Una tarea comprobable es crear una tarjeta: se crea, aparece en el DOM simulado y queda guardada en almacenamiento simulado. El diario registra lo ocurrido; Chromium bloqueó la navegación local; por ello se utilizó una prueba DOM simulada y queda pendiente la revisión real en Chrome.» Mostrad `git log --oneline` y `plan.md`. No atribuyáis verificaciones del agente a personas.
+## Diego · 5:00–10:00 (plan, proceso y skills)
+**5–8 min.** Abre plan.md y luego ejecuta `git log --oneline`. «Hay 14 tareas, desde crear la estructura hasta el HTML autónomo. Cada una tiene criterio de aceptación, comprobación y commit. Por ejemplo, T06 crea una tarea y verifica que aparece en Pendientes. En T08 falló el analizador de la prueba simulada: no reconocía etiquetas h2; se corrigió para admitir números. También hubo un bloqueo del navegador, registrado en el diario. Tras el problema de abrir archivos desde el ZIP se añadió una versión autónoma, T14, con todos los recursos integrados.» No atribuyas a los compañeros pruebas que hizo el agente; explica qué habéis comprobado vosotros realmente.
 
-## 8:00–10:00 · Alberto — Skills
-«Hay tres skills: pruebas, accesibilidad y diseño. Por ejemplo, la de accesibilidad pide etiquetas y navegación con teclado; se comprobó el título en blanco y el regreso del foco simulado; Escape real queda pendiente. La de diseño pide revisar a 390 píxeles; queda pendiente la comprobación visual, y la de pruebas comprueba búsqueda y datos.» Mostrad SKILLS.md y una carpeta skill.
+**8–10 min.** Abre SKILLS.md. «Una skill es una instrucción especializada. Usamos tres propuestas propias: pruebas, accesibilidad y diseño. La primera orientó la prueba de creación, filtro y cambio de estado; la segunda pide etiquetas y foco visible; la tercera mantiene la paleta y las tarjetas adaptables. En T13 comprobamos que combinar prioridad alta con Diego muestra una tarea y que reiniciar vuelve a seis. El equipo debe revisar y adoptar las skills.»
 
-## 10:00–15:00 · Los tres — Demo
-- 10:00–11:30, Víctor: ejecutar `npm start`, abrir localhost:8000, explicar métricas y las seis tareas.
-- 11:30–13:00, Diego: crear una tarea, cambiar dos veces su estado, mostrar cómo avanza la métrica.
-- 13:00–15:00, Alberto: editar, filtrar, recargar y eliminar; cerrar con `npm test`.
+## Alberto · 10:00–15:00 (demostración)
+**10–11 min.** En VS Code, terminal: `npm start`. Abre `http://localhost:8000`. Pulsa Reiniciar demo y confirma. Hay seis tareas, dos completadas y 33 % de progreso. H1: consultar tablero.
+
+**11–12:30 min.** H2: pulsa Nueva tarea. Título «Preparar entrega final», descripción «Revisar el proyecto», responsable Diego, prioridad Alta. Guarda. Aparece en Pendientes; el total es siete.
+
+**12:30–13:30 min.** H3: pulsa Avanzar dos veces en esa tarjeta. Pasa a En curso y después Hechas. El progreso aumenta hasta 43 % (3 de 7).
+
+**13:30–14:30 min.** H4/H5: edita con el lápiz, filtra por Diego y prioridad alta, busca «Preparar entrega», recarga la página para mostrar los cambios guardados y elimina la tarea con la X tras confirmar. Quita los filtros. Reinicia la demo si procede.
+
+**14:30–15 min.** «La app usa HTML, CSS y JavaScript, con un servidor local Node sin dependencias. Los datos se guardan en localStorage. La IA ha generado el código guiada por instrucciones y criterios; las pruebas ayudan a detectar fallos. El siguiente paso sería un servidor de datos y cuentas para sincronizar entre compañeros.»
 
 ## Preguntas del profesor
-**¿Dónde se guardan las tareas?** `src/app.js`, objeto Store (localStorage).
-**¿Cómo se filtran?** `src/model.js`, función filter, llamada por render en app.js.
-**¿Dónde se cambia el estado?** `card` en app.js, botón Avanzar.
-**¿Dónde está el diseño responsive?** Media queries al final de styles.css.
-**¿Dónde se revisan las pruebas?** tests/model.test.js y tests/start.test.js.
-**¿Es multiusuario real?** No, es una demo local; cada navegador guarda sus propios datos.
+- ¿Dónde están los datos? `src/model.js` contiene `seed`; `src/app.js` contiene `Store.load` y `Store.save`.
+- ¿Dónde se crea una tarea? `src/app.js`, evento submit del formulario.
+- ¿Dónde cambia el estado? `src/app.js`, función `card`, botón Avanzar.
+- ¿Dónde se filtra? `src/model.js`, `filter`, y `src/app.js`, `render` (responsable).
+- ¿Cómo se calcula el progreso? `updateMetrics`: completadas / total × 100.
+- ¿Qué hace build.js? Integra estilos y scripts en un único HTML que se abre sin servidor.
+- ¿Es IA dentro de la app? No. La IA se emplea para construirla, no para gestionar las tareas.
+- ¿Qué hace Git? Guarda un historial de versiones y cambios; hay un commit por tarea.
 
-Antes de la presentación: los tres deben revisar el código y realizar la demo real, acordar roles, cotejar la ficha previa y grabar un respaldo. Los tiempos y reparto son sugeridos, no evidencias de que se haya expuesto.
+## Antes de exponer
+Revisad juntos el proyecto y practicad la demo. Cotejad la ficha previa (no facilitada al agente), revisad y adoptad una skill, comprobad el aspecto real y la persistencia, grabad un respaldo y subid el repositorio a GitHub. Este guion propone el reparto; no acredita una presentación realizada ni revisión humana.

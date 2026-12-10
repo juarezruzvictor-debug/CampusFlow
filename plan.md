@@ -55,5 +55,6 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T13. (H1, H5) Mejorar el tablero y facilitar la demostración
   - Aceptación: filtro por responsable combinable con prioridad, botón de reinicio con confirmación, aspecto más claro y pruebas de regresión correctas.
   - Comprobado: 3 pruebas Node, flujo DOM simulado con filtro combinado y reinicio, sintaxis y HTTP correctos; revisión visual pendiente.
-- [ ] T14. (H1) Crear una versión autónoma y actualizar la guía
+- [x] T14. (H1) Crear una versión autónoma y actualizar la guía
   - Aceptación: el HTML autónomo contiene los mismos estilos y scripts que la versión de desarrollo, sin recursos externos; pruebas y comandos documentados.
+  - Comprobado: npm run build, 4 pruebas Node (incluida igualdad de recursos del HTML), DOM simulado y sintaxis correctos; apertura visual real pendiente.
