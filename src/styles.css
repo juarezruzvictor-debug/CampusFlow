@@ -1,1 +1,1 @@
-/* Estilos de CampusFlow. */
+body{font-family:system-ui,sans-serif;background:#f2f5fb;color:#14243c} .board{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.column{background:#e8edf5;padding:12px}.task{background:white;padding:12px;margin:12px 0}.sidebar{background:#14243c;color:white;padding:20px}

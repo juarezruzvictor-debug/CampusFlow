@@ -22,8 +22,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
   - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 
 ## Funcionalidades
-- [ ] T05. Mostrar el tablero de trabajo (H1)
+- [x] T05. Mostrar el tablero de trabajo (H1)
   - Aceptación: Se muestran las seis tareas en tres columnas.
+  - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 - [ ] T06. Crear tareas con formulario (H2)
   - Aceptación: Una tarea con título y responsable aparece en Pendientes.
 - [ ] T07. Cambiar el estado de una tarea (H3)
