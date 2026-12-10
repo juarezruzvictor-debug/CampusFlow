@@ -74,3 +74,6 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T18. (H1) Rediseñar la portada, navegación y tablero
   - Aceptación: navegación mediante enlaces a las secciones, tablero y tarjetas con nueva jerarquía, CSS adaptable y demo autónoma sin dependencias.
   - Comprobado: npm run build, 6 pruebas Node, flujos DOM simulados y npm run check correctos. Revisión visual pendiente.
+- [x] T19. (H1) Incorporar modo claro y oscuro persistente
+  - Aceptación: el botón alterna el tema, conserva las tareas, guarda la preferencia y comunica el estado con aria-pressed.
+  - Comprobado: cambio de tema, persistencia y conservación de tarjetas en DOM simulado; 6 pruebas Node, build y sintaxis correctos.

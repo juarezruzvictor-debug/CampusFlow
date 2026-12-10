@@ -46,3 +46,18 @@ function updateWorkload(){
 function setView(list){board.className=list?'board list-view':'board';field('view-board').setAttribute('aria-pressed',String(!list));field('view-list').setAttribute('aria-pressed',String(list));}
 field('view-board').onclick=()=>setView(false);field('view-list').onclick=()=>setView(true);
 field('search').addEventListener('input',render);field('priority-filter').addEventListener('change',render);field('owner-filter').addEventListener('change',render);field('deadline-filter').addEventListener('change',render);render();
+
+// El tema es independiente de las tareas y se recuerda en el navegador.
+let dark=false;
+try{dark=localStorage.getItem('campusflow.theme')==='dark';}catch(e){}
+function setTheme(value){
+  dark=value;
+  field('app-theme').setAttribute('data-theme',dark?'dark':'light');
+  const button=field('theme-toggle');
+  button.setAttribute('aria-pressed',String(dark));
+  button.setAttribute('aria-label',dark?'Activar modo claro':'Activar modo oscuro');
+  button.textContent=dark?'☀ Claro':'☾ Oscuro';
+  try{localStorage.setItem('campusflow.theme',dark?'dark':'light');}catch(e){}
+}
+field('theme-toggle').onclick=()=>setTheme(!dark);
+setTheme(dark);
