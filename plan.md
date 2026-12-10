@@ -74,3 +74,6 @@
 
 - [x] T17. Mostrar el retraso exacto en Mis avisos
   - Aceptación. El propietario puede identificar su aviso por minutos antes de retirarlo.
+
+- [x] T18. Confirmar el retorno a moderación
+  - Aceptación. Después de procesar la retirada, la pantalla muestra un mensaje de estado.
