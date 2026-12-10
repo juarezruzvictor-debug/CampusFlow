@@ -1,0 +1,31 @@
+name: Ensayo en Chrome
+on:
+  push:
+    branches: [importacion]
+permissions:
+  contents: read
+jobs:
+  navegador:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch origin main
+          git checkout --detach FETCH_HEAD
+      - name: Preparar PHP, MySQL y el navegador
+        run: |
+          sudo systemctl start mysql
+          sudo apt-get update -qq
+          sudo apt-get install -y php-cli php-mysql php-mbstring php-sqlite3 php-cgi
+          python -m pip install selenium
+          BUS_SETUP_PASSWORD=root php scripts/install.php
+      - name: Probar las reglas y las páginas
+        run: |
+          php tests/run.php
+          python tests/pages.py "$(command -v php-cgi)"
+      - name: Recorrer las cinco historias en Chrome
+        run: |
+          php -S 127.0.0.1:8000 -t public > "$RUNNER_TEMP/bus-php.log" 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          sed -i 's/assert text in browser.find_element(By.TAG_NAME, "body").text, text/assert text in browser.find_element(By.TAG_NAME, "body").text, (text, browser.current_url, browser.find_element(By.TAG_NAME, "body").text)/' tests/navegador.py
+          python tests/navegador.py || { cat "$RUNNER_TEMP/bus-php.log"; exit 1; }
