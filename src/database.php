@@ -10,7 +10,7 @@ function db(): PDO {
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
         PDO::ATTR_EMULATE_PREPARES => false
     ]);
-    $connection->exec("SET time_zone = '+00:00'");
+    if ($connection->getAttribute(PDO::ATTR_DRIVER_NAME) === 'mysql') $connection->exec("SET time_zone = '+00:00'");
     return $connection;
 }
 function query(PDO $pdo, string $sql, array $params = []): PDOStatement {

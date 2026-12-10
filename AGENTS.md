@@ -26,3 +26,4 @@ Desde la raíz: php -v, php -m, php -S localhost:8000 -t public y php tests/run.
 La aceptación incluye caso válido e inválido, permisos, errores legibles y prueba en móvil/ordenador cuando proceda. Distingue comprobaciones automáticas y manuales pendientes.
 ## Skills
 Usa skills/datos/SKILL.md en T2–T5 y T8–T11, skills/permisos/SKILL.md en T6–T11 y skills/interfaz/SKILL.md en pantallas y cierre.
+Si el entorno bloquea el retorno TCP, arranca PHP y prueba las páginas mediante CGI con un directorio de sesión compartido. Documenta por separado la revisión visual pendiente.

@@ -34,3 +34,6 @@ Se creó una línea, se rechazó un duplicado, se vinculó una parada y se compr
 
 ## T11 · moderar avisos con el rol administrador
 Se denegó la moderación al viajero y el aviso retirado por administración desapareció de la consulta. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T12 · preparar exposición y validar los recorridos de la práctica
+Se importaron esquema y semilla en MariaDB, se recorrieron 15 casos de página con CGI y se generaron una presentación de ocho diapositivas y el vídeo de respaldo. La comprobación visual en el navegador del aula sigue pendiente. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
