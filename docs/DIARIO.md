@@ -24,3 +24,4 @@ Registro real de la sesión automatizada. No representa ocho sesiones ni revisio
 | T17 | Renovación CSS, demo autónoma 2.0 y documentación | 6 pruebas Node, DOM simulado, build, sintaxis y HTTP de portada/CSS | Pendiente de revisión humana y visual |
 | T18 | Nueva identidad visual, menú de secciones, portada y tarjetas; CSS reescrito | Build, 6 pruebas Node, DOM simulado y sintaxis correctos | Revisión visual pendiente |
 | T19 | Tema claro/oscuro con variables, botón y preferencia local | Alternancia, persistencia y tarjetas en DOM simulado; 6 pruebas Node, build y sintaxis | Revisión visual pendiente |
+| T20 | Contador de resultados, limpiar filtros, documentación y paquete 3.0 | 6 pruebas Node, DOM simulado (2 de 6 y restauración), build, sintaxis y HTTP 200 de portada/CSS | Revisión visual y humana pendiente |

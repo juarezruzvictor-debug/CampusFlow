@@ -14,7 +14,7 @@ function card(task){
   const controls=element('div','task-controls');const next=element('button','move',task.status==='done'?'↺ Reabrir':'Avanzar →');next.setAttribute('aria-label','Avanzar estado');next.onclick=()=>{task.status=Model.statuses[(Model.statuses.indexOf(task.status)+1)%3];persist('Estado actualizado');};controls.append(next);const edit=element('button','icon-btn','✎');edit.setAttribute('aria-label','Editar tarea');edit.onclick=()=>openTask(task);const del=element('button','icon-btn danger','×');del.setAttribute('aria-label','Eliminar tarea');del.onclick=()=>{if(confirm('¿Eliminar esta tarea?')){tasks=tasks.filter(t=>t.id!==task.id);persist('Tarea eliminada');}};controls.append(edit,del);article.append(controls);
   return article;
 }
-function render(){updateMetrics();updateWorkload();board.replaceChildren();for(const status of Model.statuses){const col=element('section','column '+status);col.id=status;const visible=Model.filter(tasks,field("search")?.value||"",field("priority-filter")?.value||"all").filter(t=>t.status===status && (!field("owner-filter")?.value || field("owner-filter").value==="all" || t.owner===field("owner-filter").value) && (!field("deadline-filter")?.value || field("deadline-filter").value==="all" || Model.deadline(t)===field("deadline-filter").value));const head=element('div','column-head');head.append(element('span','state-icon',icons[status]),element('h3','',labels[status]),element('span','count',String(visible.length)));col.append(head);for(const task of visible)col.append(card(task));if(!visible.length)col.append(element('p','empty','No hay tareas en esta columna.'));board.append(col);}}
+function render(){updateMetrics();updateWorkload();board.replaceChildren();let visibleCount=0;for(const status of Model.statuses){const col=element('section','column '+status);col.id=status;const visible=Model.filter(tasks,field("search")?.value||"",field("priority-filter")?.value||"all").filter(t=>t.status===status && (!field("owner-filter")?.value || field("owner-filter").value==="all" || t.owner===field("owner-filter").value) && (!field("deadline-filter")?.value || field("deadline-filter").value==="all" || Model.deadline(t)===field("deadline-filter").value));visibleCount+=visible.length;const head=element('div','column-head');head.append(element('span','state-icon',icons[status]),element('h3','',labels[status]),element('span','count',String(visible.length)));col.append(head);for(const task of visible)col.append(card(task));if(!visible.length)col.append(element('p','empty','No hay tareas en esta columna.'));board.append(col);}field("result-count").textContent=`Mostrando ${visibleCount} de ${tasks.length} tareas`;}
 
 const actions=document.querySelector('#actions');
 const newButton=element('button','primary','+ Nueva tarea');newButton.setAttribute('aria-label','Nueva tarea');actions.append(newButton);
@@ -61,3 +61,9 @@ function setTheme(value){
 }
 field('theme-toggle').onclick=()=>setTheme(!dark);
 setTheme(dark);
+
+field('clear-filters').onclick=()=>{
+  field('search').value='';
+  for(const id of ['priority-filter','owner-filter','deadline-filter'])field(id).value='all';
+  render();
+};

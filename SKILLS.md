@@ -10,3 +10,5 @@ Las tres instrucciones son originales de esta entrega, generadas por el agente c
 En T13–T14 se reutilizaron las tres instrucciones: regresión del filtro combinado y reinicio, controles etiquetados y foco CSS, y diseño sin recursos externos. Se añadió una prueba de igualdad de recursos del HTML autónomo. La revisión visual sigue pendiente.
 
 En T15–T17: pruebas de límites de fechas y carga de trabajo, regresión DOM del filtro y cambio de vista, controles etiquetados con aria-pressed y reglas responsive. La comprobación de contraste visual y teclado en navegador real sigue pendiente.
+
+T18–T20: la skill de diseño se aplicó a la nueva portada y variables de tema; la de accesibilidad al botón de tema con `aria-pressed` y contador con `role=status`; la de pruebas a la alternancia de tema, preferencia local y restauración de filtros en el DOM simulado. No se realizó una auditoría visual en navegador real.

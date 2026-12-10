@@ -32,3 +32,10 @@ Alterna entre Tablero y Lista con los botones del panel. Usa Todas las fechas pa
 AGENTS.md, plan.md, SKILLS.md, código, pruebas, diario y guion de 15 minutos. El historial Git es real y local, creado por el agente durante esta ejecución. Para entregar un repositorio remoto, cread uno vacío en GitHub y ejecutad `git remote add origin URL_DEL_REPOSITORIO` y `git push -u origin main` (sustituid la URL). No se ha publicado ni verificado una revisión humana. Chromium del entorno bloqueó la navegación; se verificaron HTTP, sintaxis y lógica con DOM simulado. Falta comprobar la apariencia y el funcionamiento en un Chrome real, incluida la recarga y Escape.
 
 **Importante:** no se facilitó la ficha previa. Este tema, historias y tecnologías son una propuesta; el equipo debe cotejarlos con la ficha real. Las tres skills fueron preparadas por el agente para revisión/adopción del equipo. No se ha realizado la exposición ni una grabación humana de respaldo.
+
+## Novedades 3.0
+- Portada renovada y navegación a Resumen, Tablero y Equipo.
+- Tema claro/oscuro mediante el botón superior; preferencia almacenada localmente si el navegador lo permite.
+- Contador de resultados y botón Limpiar filtros, que no borra ninguna tarea.
+- Diseño adaptable y recursos totalmente locales. No hay cuentas ni sincronización entre equipos.
+- 20 tareas y 20 commits locales; 6 pruebas Node y pruebas adicionales de flujos en DOM simulado.

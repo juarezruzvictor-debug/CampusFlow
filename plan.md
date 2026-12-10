@@ -77,3 +77,6 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T19. (H1) Incorporar modo claro y oscuro persistente
   - Aceptación: el botón alterna el tema, conserva las tareas, guarda la preferencia y comunica el estado con aria-pressed.
   - Comprobado: cambio de tema, persistencia y conservación de tarjetas en DOM simulado; 6 pruebas Node, build y sintaxis correctos.
+- [x] T20. (H5) Mejorar el control de filtros y cerrar la versión
+  - Aceptación: el contador cambia con los filtros y Limpiar filtros restaura todas las tareas sin borrar datos; README y exposición actualizados.
+  - Comprobado: contador 2 de 6 y restauración 6 de 6 en DOM simulado; 6 pruebas Node, build y sintaxis correctos; portada y CSS HTTP 200. Revisión visual real pendiente.

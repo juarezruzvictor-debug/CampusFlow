@@ -15,3 +15,5 @@ if(stage>=12){map.get('view-list').emit('click');assert.equal(map.get('board').c
 console.log('OK: lógica DOM simulada, etapa '+stage);
 
 if(stage>=12){map.get('theme-toggle').emit('click');assert.equal(map.get('app-theme')['data-theme'],'dark');assert.equal(map.get('theme-toggle')['aria-pressed'],'true');assert.equal(storage.get('campusflow.theme'),'dark');map.get('theme-toggle').emit('click');assert.equal(map.get('app-theme')['data-theme'],'light');assert.equal(storage.get('campusflow.theme'),'light');assert.equal(cards().length,2);}
+
+if(stage>=12){assert.equal(map.get('result-count').textContent,'Mostrando 2 de 6 tareas');map.get('clear-filters').emit('click');assert.equal(cards().length,6);assert.equal(map.get('result-count').textContent,'Mostrando 6 de 6 tareas');assert.equal(map.get('owner-filter').value,'all');}

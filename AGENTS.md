@@ -58,3 +58,4 @@ Leer `skills/pruebas/SKILL.md` al añadir lógica o pruebas; `skills/accesibilid
 
 ## Diseño 3.0
 Mantener la nueva identidad con azul noche, violeta, lavanda y superficies neutras. Priorizar el tablero y colocar la carga de trabajo debajo; los enlaces de navegación llevan a secciones reales. Usar SVG local y variables CSS sin dependencias.
+El tema alternativo debe conservar contraste legible y foco visible; almacenar la preferencia bajo una clave distinta de las tareas. Limpiar filtros no modifica los datos, y el contador solo refleja las tarjetas visibles.
