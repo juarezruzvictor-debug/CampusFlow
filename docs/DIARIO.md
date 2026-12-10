@@ -7,3 +7,4 @@ Registro real de la sesión automatizada. No representa ocho sesiones ni revisio
 | T01 | Servidor, HTML, comandos, instrucciones y plan | HTTP 200; 1 pruebas Node correctas, sintaxis correcta. | Pendiente de revisión humana |
 | T02 | src y tres skills propias propuestas | HTTP 200; 1 pruebas Node correctas, sintaxis correcta. | Pendiente de revisión humana |
 | T03 | Modelo y prueba de datos | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |
+| T04 | Persistencia local, lectura simulada | HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado. | Pendiente de revisión humana |

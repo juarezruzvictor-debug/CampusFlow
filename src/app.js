@@ -1,1 +1,2 @@
-// Interacción con la interfaz.
+// Persistencia local. Ante datos dañados se recupera la demo.
+const Store={key:'campusflow.tasks.v1',load(){try{const raw=localStorage.getItem(this.key);if(raw){const data=JSON.parse(raw);if(Array.isArray(data)&&data.every(t=>t&&typeof t.id==='string'&&typeof t.title==='string'&&typeof t.description==='string'&&Model.owners.includes(t.owner)&&Model.statuses.includes(t.status)&&Model.priorities.includes(t.priority)&&typeof t.due==='string'))return data;}}catch(e){console.warn('No se pudieron leer los datos locales',e);}return Model.seed();},save(tasks){try{localStorage.setItem(this.key,JSON.stringify(tasks));return true;}catch(e){return false;}}};

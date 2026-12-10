@@ -17,8 +17,9 @@ Historias de usuario (propuesta, no se aportó la ficha previa): H1 consultar ta
 - [x] T03. Definir tareas de ejemplo y modelo (H1)
   - Aceptación: Se generan seis tareas ficticias, con tres estados válidos.
   - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
-- [ ] T04. Guardar y recuperar las tareas (H1)
+- [x] T04. Guardar y recuperar las tareas (H1)
   - Aceptación: Guardar una lista y recuperarla devuelve la tarea nueva (prueba de persistencia simulada).
+  - Comprobado: HTTP 200; 2 pruebas Node correctas, sintaxis correcta; lógica de la interfaz comprobada en DOM simulado.
 
 ## Funcionalidades
 - [ ] T05. Mostrar el tablero de trabajo (H1)
