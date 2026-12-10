@@ -13,3 +13,6 @@ La semilla produjo dos sentidos de L1, cuatro paradas y tres avisos. Se repitier
 
 ## T4 · seleccionar línea, sentido y parada
 La combinación L1–Estación–Plaza Mayor fue válida y se rechazaron dos trayectos incoherentes. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.
+
+## T5 · consultar incidencias recientes por trayecto
+La consulta excluyó el aviso de 130 minutos y devolvió primero el retraso de 12 minutos. Se repitieron las pruebas acumuladas y el análisis de sintaxis PHP.

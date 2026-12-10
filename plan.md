@@ -22,8 +22,9 @@
   - Aceptación. El viajero elige una combinación válida; una parada ajena no produce resultados.
   - Comprobado. La combinación L1–Estación–Plaza Mayor fue válida y se rechazaron dos trayectos incoherentes.
 
-- [ ] T5. H2 · Consultar incidencias recientes con hora y retraso
+- [x] T5. H2 · Consultar incidencias recientes con hora y retraso
   - Aceptación. Orden descendente, ventana de dos horas, estado vacío y fuente visible.
+  - Comprobado. La consulta excluyó el aviso de 130 minutos y devolvió primero el retraso de 12 minutos.
 
 - [ ] T6. H3 · Registrar cuentas y validar los datos
   - Aceptación. Correo único, contraseña con hash y rol inicial user.
